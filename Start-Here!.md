@@ -67,8 +67,18 @@ What you basically did is make a copy of the project in your own repository. Whe
 
 ## Pull Request
 
-to be added
+On GitHub Desktop, you will see a box like this:
 
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/a70b9e58-1033-4f6b-9d4d-2fdc5897a920)
 
+CLICK THE DOWN ARROW next to the button and choose "Create Pull Request".
 
+You will be taken to a page like this: 
 
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/9963d768-0e11-4982-9e4b-3d049e0b5f88)
+
+Make sure the check box is checked so I can fix stuff if needed. Then click Create Pull Request. That will make a new pull request on this page: https://github.com/kkuhn317/LUMMM/pulls
+
+If this doesn't work, please message me on my discord server (https://discord.gg/tRea9ew86J) and I will help you!
+
+Once I (BookwormKevin) or Roombie reviews your changes your level/bug fixes/whatever will be added to the game!!
