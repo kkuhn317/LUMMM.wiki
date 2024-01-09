@@ -37,7 +37,7 @@ Once that's done, you can finally open the project! It should look something lik
 
 Now if you are using Visual Studio Code, please follow this tutorial to get that set up with Unity: https://code.visualstudio.com/docs/other/unity
 
-You are ready to start! Please look at the other wiki pages to find out how to add stuff to the game (when those pages are added...)
+You are ready to start! Please look at the other wiki pages to find out how to add stuff to the game. [Making a new level](https://github.com/kkuhn317/LUMMM/wiki/Creating-a-Level) is a good place to start.
 
 Once you are done making changes to the game, open GitHub Desktop again and follow the steps below!
 
