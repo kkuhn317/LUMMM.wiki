@@ -114,7 +114,14 @@ MAKE SURE EDIT MODE IS NOT ON!! PLEASE DO NOT EDIT THE PALETTES!
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/bc032fb6-1d2c-46ae-adf5-1ecbfd9d7801)
 
-To place tiles, click on the tile you want to place, then
+To place tiles, click on the tile you want to place, then click where you want to place it.
 
+To remove tiles, select the eraser and then click the tiles you want to remove: 
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/f2b5cc72-8139-4dc1-b1c3-637b8179cd75)
+
+You might get stuck in tile placement mode. To get out, select an object and then click one of these buttons on the top left of the level window:
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d95f016b-5773-4723-9995-17dda5ae7122)
 
 Hopefully this helps you figure out how to make your own levels! If you have questions, please ask in the Discord server: https://discord.gg/tRea9ew86J 
