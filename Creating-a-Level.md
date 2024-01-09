@@ -124,4 +124,21 @@ You might get stuck in tile placement mode. To get out, select an object and the
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d95f016b-5773-4723-9995-17dda5ae7122)
 
-Hopefully this helps you figure out how to make your own levels! If you have questions, please ask in the Discord server: https://discord.gg/tRea9ew86J 
+## Editing Level Properties
+
+If you select the Game Manager, you should see a script in the inspector with a lot of properties about the level. Here are the main things you can change about the level:
+- Starting Time: How much time you get in the level
+- Rank Conditions: How many points you need for each rank
+
+To set the level name in the pause menu, Please do the following:
+
+1. Navigate inside the GameManager to find this object called "Current level Text":
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/282ca576-87d3-49d6-a0a8-41d09f90abbb)
+
+In the inspector, change the text to what you want:
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/6a2657eb-94fa-4a49-9baf-d32b99fca4f0)
+
+
+Hopefully this helps you figure out how to make your own levels! If you have questions, please ask in the Discord server: https://discord.gg/tRea9ew86J
