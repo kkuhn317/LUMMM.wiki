@@ -13,7 +13,7 @@ On the left side is your object list. Here is what some of these objects do:
    - Foreground: Solid blocks that objects can collide with.
 - Background Image: The image that sits behind all the other objects that has far away background elements. You can change the image or add more of these to your level.
 - Secret room bg: example of how to set another background for a different part of the level.
-- Main Camera: The camera. It contains a Camera Follow script that determines the bounds of the camera.
+- Main Camera: The camera. It contains a Camera Follow script that determines how it follows the player, and 1 or more Camera Bounds scripts that determine the areas that the camera can be in.
 - Invis wall: A block that the player can collide with but is invisible.
 - Death Barrier: You instantly die when you touch it, and other stuff can get destroyed also.
 - FadeInOut: Used to make the screen fade to black for a second while changing scenes
