@@ -25,7 +25,7 @@ On the left side is your object list. Here is what some of these objects do:
 The other objects are things like enemies, blocks, and other objects in the level.
 
 ## Selecting and Moving Objects
-First, select the object(s) you want to move. This can by clicking it (might take a few tries), selecting it (sometimes works better), or choosing it in the object list on the left.
+First, select the object(s) you want to move. This can by clicking it (might take a few tries), dragging a box around it (sometimes works better), or choosing it in the object list on the left.
 Next, choose the arrows button on the top left of the scene view (or press the W key)
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/bbb132b1-d1b6-4750-a6d5-6e08837193d6)
@@ -76,19 +76,19 @@ Now the mushroom is inside the block! Try putting enemies or other things in the
 
 ### Example 2: Modifying an Enemy/Item
 
-In this example I will modify some properties about a goomba.
+In this example I will modify some properties about a Goomba.
 
-I select the goomba and look in the inspector to find its properties. I see a "Goomba" script that has many many properties in it. Do not be worried about all the options, I will tell you what the most important ones are for. These properties are in many of the movable objects.
+I select the Goomba and look in the inspector to find its properties. I see a "Goomba" script that has many many properties in it. Do not be worried about all the options, I will tell you what the most important ones are for. These properties are in many of the movable objects.
 
-- Moving Left: If the object moves left (checked) or right (unchecked)
-- Velocity: Speed of the object. It should have some x velocity to start if you want it to move horizontally.
-- Gravity: How fast the object falls down.
-- Floor/Wall Mask: What layers the object collides with. You can add "Player" to the wall mask to make the object bounce off the player.
-- Dont Fall Off Ledges: If turned on, it will turn around when it reaches a ledge (like a red koopa)
-- Flip Object: should the object sprite flip when it moves the other direction? (usually don't need to change)
-- Carryable: Can the object be carried?
-- Movement: How does the object move? You can set this to Still to make it not move!
-- Can Be Fireballed: Can Mario's fireballs kill it?
+- `Moving Left`: If the object moves left (checked) or right (unchecked)
+- `Velocity`: Speed of the object. It should have some x velocity to start if you want it to move horizontally.
+- `Gravity`: How fast the object falls down.
+- `Floor/Wall Mask`: What layers the object collides with. You can add "Player" to the wall mask to make the object bounce off the player.
+- `Dont Fall Off Ledges`: If turned on, it will turn around when it reaches a ledge (like a red Koopa)
+- `Flip Object`: should the object sprite flip when it moves the other direction? (usually don't need to change)
+- `Carryable`: Can the object be carried?
+- `Movement`: How does the object move? You can set this to Still to make it not move!
+- `Can Be Fireballed`: Can Mario's fireballs kill it?
 
 ## Adding/Removing Tiles
 
@@ -110,7 +110,7 @@ You can also set the palette using this dropdown:
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/e197a6ea-e58d-42ef-88d8-ce5ee8d9a419)
 
-MAKE SURE EDIT MODE IS NOT ON!! PLEASE DO NOT EDIT THE PALETTES!
+*MAKE SURE EDIT MODE IS NOT ON!! PLEASE DO NOT EDIT THE PALETTES!*
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/bc032fb6-1d2c-46ae-adf5-1ecbfd9d7801)
 
