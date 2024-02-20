@@ -2,7 +2,7 @@
 
 Open the project in Unity to get started.
 
-FIRST, Go into Assets > Scenes > Levels and copy+paste the scene named "TEMPLATE" (select it and press ctrl + d). A new scene named "TEMPLATE 1" should be created. Double click that new scene to open it.
+FIRST, Go into Assets > Scenes > Levels > Test and copy+paste the scene named "TEMPLATE" (select it and press ctrl + d). A new scene named "TEMPLATE 1" should be created. Move the scene out of the Test folder and rename it. Double click that new scene to open it.
 
 ## About the Objects In the Template
 On the left side is your object list. Here is what some of these objects do:
@@ -101,6 +101,7 @@ It might take a while to load, so be patient. Once it loads, it should look like
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/b96dc8ff-51b3-4c39-a176-2b01650ddc18)
 
 DO NOT ADD ANY OBJECTS LIKE ENEMIES, QUESTION BLOCKS, OR ITEMS IN THIS WAY. ALL TILES PLACED WILL NOT DO ANYTHING.
+ALSO, DO NOT ADD SLOPES WITH COLLISION! Instead, follow the instructions on how to add slopes down below.
 
 You can select the active tilemap using the dropdown. Foreground objects can be collided by Mario.
 
@@ -124,10 +125,44 @@ You might get stuck in tile placement mode. To get out, select an object and the
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d95f016b-5773-4723-9995-17dda5ae7122)
 
+## Adding Slopes
+
+Because of how the movement of Mario and objects works, you need to do more work to make a slope. Follow the instructions below:
+1. Go in the Tile Palette and place down slope blocks in the BACKGROUND. They should NOT have collision on them.
+2. Go in the Prefabs folder and you should see an object named "Slope". Put that in your level where you put the slope tiles.
+3. Change the Polygon Collider 2D to have the points make a triangle representing your slope. It should not be random numbers after the decimal point. It has to be perfectly aligned with the tile grid. Make sure the transform position of the slope is aligned with the grid (whole numbers only usually).
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/768c3d11-1d59-4782-9e84-cfc45b6e2786)
+
+4. Now, set the angle of your slope on the Slope script. If it goes up from left to right, it should be between 0 and 90. If it goes down from left to right, it should be between -90 and 0. In this case, the angle is 45 degrees.
+5. Unfortunately, that's not quite everything. If your slope goes uphill and ends with a ground piece next to it (which is very likely), you will have issues where mario will run into the side of the ground while going up the slope. To fix this, remove the ground tile from the foreground, and replace it on the background. Then, put a box collider object where the ground is, but set it to be a TRIGGER collider. Set the Tag to Slope and the Layer to Ground.
+
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d03e9287-a1b7-496b-9e19-d3985bb2340a)
+![image](https://github.com/kkuhn317/LUMMM/assets/55213985/921e18b0-c481-4782-bb36-35e504bc8f5c)
+
+## Controlling the Camera
+
+On your Main Camera, you should see a few scripts. I will talk about how to use them in this section.
+
+### Camera Follow
+This is the main camera script. It will automatically follow the player; here is what the properties do:
+- `Smooth Damp Time`: How long it takes for the camera to catch up to Mario. Higher -> smoother but slower.
+- `Snap to Bounds`: If the player moves between Camera Zones, should the Camera immediately snap inside the zone? If false, the Camera will smoothly move between zones.
+- `Offset`: How much the camera will move when you look up. Currently not used for much except in Tiny Goomba Maze.
+
+### Camera Zone
+This represents a zone that the camera can move around in. Use these to help separate sections of a level. You can add as many of these scripts as you want, just try not to make them overlap (I'm not sure what happens if you do that)
+- `Top Left`, `Bottom Right`: For setting the bounds of the zone. Please make sure the top left point is actually in the top left, and the bottom right point is actually in the bottom right.
+- `Lock to Horizontal`: If set, the camera will not move vertically to center on Mario.
+- `Lock to Vertical`: If set, the camera will not move horizontally to center on Mario.
+If both of these are set, the camera will always go to the center of the zone when Mario is inside it. You will see a green line or dot that represents where the camera will move.
+- `Lock Offset`: Use X offset with `Lock to Vertical`, and Y offset with `Lock to Horizontal`. It will change the X/Y position that the camera will be locked to. You can see the green line/dot move as you change it.
+
 ## Editing Level Properties
 
 If you select the Game Manager, you should see a script in the inspector with a lot of properties about the level. Here are the main things you can change about the level:
 - Starting Time: How much time you get in the level
+- Music: The music object in the level. This needs to be set, or it will not play correctly.
 - Rank Conditions: How many points you need for each rank
 
 To set the level name in the pause menu, Please do the following:
@@ -139,6 +174,8 @@ To set the level name in the pause menu, Please do the following:
 In the inspector, change the text to what you want:
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/6a2657eb-94fa-4a49-9baf-d32b99fca4f0)
+
+
 
 
 Hopefully this helps you figure out how to make your own levels! If you have questions, please ask in the Discord server: https://discord.gg/tRea9ew86J
