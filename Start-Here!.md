@@ -11,7 +11,7 @@ Download all of these first.
 
 You also need to make a GitHub Account.
 
-Go to the main GitHub page (https://github.com/kkuhn317/LUMMM) and click the green "Code button", then click "Open with GitHub Desktop"
+Go to the main GitHub page (https://github.com/kkuhn317/LUMMM) and click the green "Code" button, then click "Open with GitHub Desktop"
 
 It will open up GitHub Desktop, choose where you want the code to go and click Clone.
 
