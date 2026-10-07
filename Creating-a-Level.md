@@ -101,7 +101,6 @@ It might take a while to load, so be patient. Once it loads, it should look like
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/b96dc8ff-51b3-4c39-a176-2b01650ddc18)
 
 DO NOT ADD ANY OBJECTS LIKE ENEMIES, QUESTION BLOCKS, OR ITEMS IN THIS WAY. ALL TILES PLACED WILL NOT DO ANYTHING.
-ALSO, DO NOT ADD SLOPES WITH COLLISION! Instead, follow the instructions on how to add slopes down below.
 
 You can select the active tilemap using the dropdown. Foreground objects can be collided by Mario.
 
@@ -125,21 +124,6 @@ You might get stuck in tile placement mode. To get out, select an object and the
 
 ![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d95f016b-5773-4723-9995-17dda5ae7122)
 
-## Adding Slopes
-
-Because of how the movement of Mario and objects works, you need to do more work to make a slope. Follow the instructions below:
-1. Go in the Tile Palette and place down slope blocks in the BACKGROUND. They should NOT have collision on them.
-2. Go in the Prefabs folder and you should see an object named "Slope". Put that in your level where you put the slope tiles.
-3. Change the Polygon Collider 2D to have the points make a triangle representing your slope. It should not be random numbers after the decimal point. It has to be perfectly aligned with the tile grid. Make sure the transform position of the slope is aligned with the grid (whole numbers only usually).
-
-![image](https://github.com/kkuhn317/LUMMM/assets/55213985/768c3d11-1d59-4782-9e84-cfc45b6e2786)
-
-4. Now, set the angle of your slope on the Slope script. If it goes up from left to right, it should be between 0 and 90. If it goes down from left to right, it should be between -90 and 0. In this case, the angle is 45 degrees.
-5. Unfortunately, that's not quite everything. If your slope goes uphill and ends with a ground piece next to it (which is very likely), you will have issues where mario will run into the side of the ground while going up the slope. To fix this, remove the ground tile from the foreground, and replace it on the background. Then, put a box collider object where the ground is, but set it to be a TRIGGER collider. Set the Tag to Slope and the Layer to Ground.
-
-![image](https://github.com/kkuhn317/LUMMM/assets/55213985/d03e9287-a1b7-496b-9e19-d3985bb2340a)
-![image](https://github.com/kkuhn317/LUMMM/assets/55213985/921e18b0-c481-4782-bb36-35e504bc8f5c)
-
 ## Controlling the Camera
 
 On your Main Camera, you should see a few scripts. I will talk about how to use them in this section.
@@ -160,7 +144,7 @@ If both of these are set, the camera will always go to the center of the zone wh
 
 ## Editing Level Properties
 
-If you select the Game Manager, you should see a script in the inspector with a lot of properties about the level. Here are the main things you can change about the level:
+If you select the Game Manager, you should see scripts in the inspector with a lot of properties about the level. Here are the main things you can change about the level:
 - Starting Time: How much time you get in the level
 - Music: The music object in the level. This needs to be set, or it will not play correctly.
 - Rank Conditions: How many points you need for each rank
